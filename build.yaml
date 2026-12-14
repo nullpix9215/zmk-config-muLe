@@ -1,0 +1,11 @@
+include:
+ - board: seeeduino_xiao_ble
+   shield: muLe_left
+   snippet: studio-rpc-usb-uart
+   artifact-name: muLe_left
+ - board: seeeduino_xiao_ble
+   shield: muLe_right
+   artifact-name: muLe_right
+ - board: seeeduino_xiao_ble
+   shield: settings_reset
+   artifact-name: xiao_reset

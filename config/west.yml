@@ -1,0 +1,11 @@
+manifest:
+  remotes:
+    - name: skubmdi
+      url-base: https://github.com/skubmdi
+  projects:
+    - name: zmk-keyboard-muLe
+      remote: skubmdi
+      revision: main
+      import: west.yml
+  self:
+    path: config
