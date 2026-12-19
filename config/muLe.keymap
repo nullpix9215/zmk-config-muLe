@@ -96,10 +96,58 @@
 		compatible = "zmk,keymap";
 		qwerty {
 			bindings = <
-				&kp Q	&kp W	&kp E	&kp R	&kp T						&kp Y	&kp U	&kp I		&kp O	&kp P
-				&kp A	&kp S	&kp D	&kp F	&kp G						&kp H	&kp J	&kp K		&kp L	&kp SEMI
-				&kp Z	&kp X	&kp C	&kp V	&kp B						&kp N	&kp M	&kp COMMA	&kp DOT	&kp SLASH
-				&kp N2	&kp N3	&kp N4	&kp N5	&kp N6	&kp SPACE &kp ENTER	&kp N7	&kp N8	&kp N9		&kp N0	&kp RBKT
+				&kp Q	&kp W		&kp E			&kp R			&kp T			&kp Y			&kp U	&kp I		&kp O		&kp P
+				&kp A	&kp S		&kp D			&kp F			&kp G			&kp H			&kp J	&kp K		&kp L		&kp SEMI
+				&kp Z	&kp X		&kp C			&kp V			&kp B			&kp N			&kp M	&kp COMMA	&kp DOT		&kp SLASH
+						&mt LCTRL LS(CAPSLOCK)	&mt LSHFT INT2	&mt LALT ESC	&lt CTRL TAB	&lt NUMB SPACE	&lt FUNC ENTER
+			>;
+		};
+		dvorak {
+			bindings = <
+				&kp SLASH	&kp COMMA		&kp DOT		&kp P	&kp Y	&kp F	&kp G	&kp C	&kp R	&kp L
+				&kp A		&kp O			&kp E		&kp U	&kp I	&kp D	&kp H	&kp T	&kp N	&kp S
+				&kp SEMI	&kp Q			&kp J		&kp K	&kp X	&kp B	&kp M	&kp W	&kp V	&kp Z
+							&base_layer		&trans		&trans	&trans	&trans	&trans
+			>;
+		};
+		colemak {
+			bindings = <
+				&kp Q	&kp W		&kp F	&kp P	&kp G	&kp J	&kp L	&kp U		&kp Y	&kp SEMI
+				&kp A	&kp R		&kp S	&kp T	&kp D	&kp H	&kp N	&kp E		&kp I	&kp O
+				&kp Z	&kp X		&kp C	&kp V	&kp B	&kp K	&kp M	&kp COMMA	&kp DOT	&kp SLASH
+						&base_layer	&trans	&trans	&trans	&trans	&trans
+			>;
+		};
+		eucalyn {
+			bindings = <
+				&kp Q	&kp W		&kp COMMA	&kp DOT		&kp SEMI	&kp M	&kp R	&kp D	&kp Y	&kp P
+				&kp A	&kp O		&kp E		&kp I		&kp U		&kp G	&kp T	&kp K	&kp S	&kp N
+				&kp Z	&kp X		&kp C		&kp V		&kp F		&kp B	&kp H	&kp J	&kp L	&kp SLASH
+						&base_layer	&trans		&trans		&trans		&trans	&trans
+			>;
+		};
+		function {
+			bindings = <
+				&kp GRAVE	&kp F2		&kp F3				&kp F4		&kp F5		&kp MINUS	&kp EQUAL	&kp INT3	&kp BSPC	&kp INS
+				&kp F6		&kp F7		&kp F8				&kp F9		&kp F10		&none		&none		&none		&none		&kp DEL
+				&kp PSCRN	&kp SLCK	&kp PAUSE_BREAK	&kp F11		&kp F12		&none		&kp INT5	&none		&kp INT4	&kp K_APP
+							&trans		&trans			&trans		&trans		&trans		&trans
+			>;
+		};
+		number {
+			bindings = <
+				&kp N1			&kp N2				&kp N3			&kp N4			&kp N5			&hkp LSHFT N1	&hkp LSHFT N2	&hkp LSHFT N3	&hkp LSHFT N4	&hkp LSHFT N5
+				&kp N6			&kp N7				&kp N8			&kp N9			&kp N0			&hkp LSHFT N6	&hkp LSHFT N7	&hkp LSHFT N8	&hkp LSHFT N9	&kp SQT
+				&kp KP_SLASH	&kp KP_ASTERISK		&kp KP_MINUS	&kp KP_PLUS		&kp KP_DOT		&none			&kp LBKT		&kp RBKT		&kp NUHS		&kp INT1
+								&trans				&trans			&trans			&trans			&trans			&trans
+			>;
+		};
+		control {
+			bindings = <
+				&kp C_VOL_UP	&hkp RC(RGUI) LEFT	&hkp RGUI UP	&hkp RC(RGUI) RIGHT		&none			&none	&kp PG_UP	&kp UP		&kp PG_DN	&none
+				&kp C_VOL_DN	&hkp RGUI LEFT		&hkp RGUI DOWN	&hkp RGUI RIGHT			&none			&none	&kp LEFT	&kp DOWN	&kp RIGHT	&none
+				&kp C_MUTE		&none				&none			&none					&none			&none	&kp HOME	&none		&kp END		&none
+								&trans				&trans				&trans					&trans				&trans	&trans
 			>;
 		};
 	};
