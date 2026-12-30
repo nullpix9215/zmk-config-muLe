@@ -4,7 +4,8 @@
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
-#include <input/processors/sensor_rotation.dtsi>
+//#include <input/processors/sensor_rotation.dtsi>
+#include <dt-bindings/zmk/pointing.h>
 
 #define QWERTY	0
 #define DVORAK	1
