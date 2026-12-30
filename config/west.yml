@@ -2,10 +2,15 @@ manifest:
   remotes:
     - name: skubmdi
       url-base: https://github.com/skubmdi
+    - name: hsgw
+      url-base: https://github.com/hsgw
   projects:
     - name: zmk-keyboard-muLe
       remote: skubmdi
       revision: main
       import: west.yml
+    - name: zmk-feature-sensor_rotation
+      remote: hsgw
+      revision: main
   self:
     path: config
