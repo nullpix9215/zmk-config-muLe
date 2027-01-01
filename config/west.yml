@@ -1,12 +1,12 @@
 manifest:
   remotes:
-    - name: nullpix
+    - name: nullpix9215
       url-base: https://github.com/nullpix9215
     - name: hsgw
       url-base: https://github.com/hsgw
   projects:
     - name: zmk-keyboard-muLe
-      remote: nullpix
+      remote: nullpix9215
       revision: main
       import: west.yml
     - name: zmk-feature-sensor_rotation
