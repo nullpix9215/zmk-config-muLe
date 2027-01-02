@@ -26,7 +26,7 @@
 
     chosen {
         
-        zmk,physical-layout = &layoutL21R21;
+        zmk,physical-layout = &layoutL21R19;
     };
 
 	behaviors {
